@@ -4,7 +4,7 @@
 4:C
 ```
 
-`C` is not set to `4`. This will override any numbers, so using `C` won't push `12` anymore, it will push `4`. You can use any Unicode characters, but they will add to you [byte count](https://mothereff.in/byte-counter).
+`C` is now set to `4`. This will override any numbers, so using `C` won't push `12` anymore, it will push `4`. You can use any Unicode characters, but they will add to you [byte count](https://mothereff.in/byte-counter).
 
 To push the value of a variable, you just have to use it as an operator.
 
